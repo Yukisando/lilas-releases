@@ -1,0 +1,8 @@
+{
+  "build": 13,
+  "version": "1.0.0",
+  "sha256": "d2348758da16fea9b1cab79704eac0cb5debde21a6f14ee8c2e14f6cd704508e",
+  "size": 54680403,
+  "notes": "Updater: wait for Play Protect's scan prompt instead of failing at 90 s",
+  "commit": "c968a1b"
+}
